@@ -29,7 +29,8 @@ dependencies {
     implementation("androidx.tv:tv-foundation:1.0.0-alpha11")
     implementation("androidx.tv:tv-material:1.0.0-rc02")
     implementation("androidx.activity:activity-compose:1.9.1")
-
+    implementation("androidx.appcompat:appcompat:1.6.1")
+    
     // Media3 ExoPlayer (IPTV / VOD)
     implementation("androidx.media3:media3-exoplayer:1.4.1")
     implementation("androidx.media3:media3-exoplayer-hls:1.4.1")
