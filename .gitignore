@@ -1,0 +1,23 @@
+# Android & Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Segredos e listas IPTV privadas (NUNCA subir para o GitHub)
+*.m3u
+*.m3u8
+*.xmltv
+secrets.properties
+api_keys.env
+
